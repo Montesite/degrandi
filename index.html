@@ -1,70 +1,449 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Escritório Contábil De Grandi - Contabilidade em Gaurama/RS</title>
-    <meta name="description" content="Escritório de contabilidade em Gaurama/RS oferecendo serviços contábeis completos para empresas. Mais de 20 anos de experiência e tradição no mercado." />
-    <meta name="keywords" content="contabilidade, escritório contábil, Gaurama, RS, Rio Grande do Sul, imposto de renda, abertura de empresa, folha de pagamento" />
-    <meta name="author" content="Escritório Contábil De Grandi" />
-    
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Escritório Contábil De Grandi - Contabilidade em Gaurama/RS" />
-    <meta property="og:description" content="Escritório de contabilidade em Gaurama/RS oferecendo serviços contábeis completos para empresas. Mais de 20 anos de experiência e tradição no mercado." />
-    <meta property="og:image" content="/lovable-uploads/d23a9dcf-257f-4b04-a3e6-2dc5a316722b.png" />
-    <meta property="og:url" content="https://escritoriodegrandi.com.br" />
-    <meta property="og:site_name" content="Escritório Contábil De Grandi" />
-    
-    <!-- Twitter -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Escritório Contábil De Grandi - Contabilidade em Gaurama/RS" />
-    <meta name="twitter:description" content="Escritório de contabilidade em Gaurama/RS oferecendo serviços contábeis completos para empresas. Mais de 20 anos de experiência e tradição no mercado." />
-    <meta name="twitter:image" content="/lovable-uploads/d23a9dcf-257f-4b04-a3e6-2dc5a316722b.png" />
-    
-    <meta name="theme-color" content="#3B82F6" />
-    <link rel="canonical" href="https://escritoriodegrandi.com.br/" />
-    <link rel="icon" href="/lovable-uploads/d23a9dcf-257f-4b04-a3e6-2dc5a316722b.png" type="image/png" />
-    
-    <!-- SEO Tags -->
-    <meta name="robots" content="index, follow" />
-    <meta name="language" content="Portuguese" />
-    <meta name="revisit-after" content="7 days" />
-    <meta name="geo.region" content="BR-RS" />
-    <meta name="geo.placename" content="Gaurama" />
-    
-    <!-- Google Analytics - Ready for integration -->
-    <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'GA_MEASUREMENT_ID');
-    </script> -->
-    
-    <!-- Facebook Pixel - Ready for integration -->
-    <!-- <script>
-      !function(f,b,e,v,n,t,s)
-      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];t=b.createElement(e);t.async=!0;
-      t.src=v;s=b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t,s)}(window, document,'script',
-      'https://connect.facebook.net/en_US/fbevents.js');
-      fbq('init', 'FACEBOOK_PIXEL_ID');
-      fbq('track', 'PageView');
-    </script> -->
-  </head>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Escritório Contábil De Grandi - Contabilidade em Gaurama/RS</title>
+<meta name="description" content="Escritório de contabilidade em Gaurama/RS oferecendo serviços contábeis completos para empresas. Mais de 40 anos de experiência e tradição no mercado." />
+<meta name="keywords" content="contabilidade, escritório contábil, Gaurama, RS, Rio Grande do Sul, imposto de renda, abertura de empresa, folha de pagamento" />
+<meta name="author" content="Escritório Contábil De Grandi" />
 
-  <body>
-    <div id="root"></div>
-    <!-- Rodapé MonteSite - Atualização Automática -->
-    <div id="montesite-footer-badge"></div>
-    <script src="https://vaabpicspdbolvutnscp.supabase.co/functions/v1/get-footer-iframe"></script>
-    <!-- IMPORTANT: DO NOT REMOVE THIS SCRIPT TAG OR THIS VERY COMMENT! -->
-    <script src="https://cdn.gpteng.co/gptengineer.js" type="module"></script>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Escritório Contábil De Grandi - Contabilidade em Gaurama/RS" />
+<meta property="og:description" content="Escritório de contabilidade em Gaurama/RS oferecendo serviços contábeis completos para empresas. Mais de 40 anos de experiência e tradição no mercado." />
+<meta property="og:image" content="images/hero.png" />
+<meta property="og:url" content="https://escritoriodegrandi.com.br" />
+<meta property="og:site_name" content="Escritório Contábil De Grandi" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Escritório Contábil De Grandi - Contabilidade em Gaurama/RS" />
+<meta name="twitter:description" content="Escritório de contabilidade em Gaurama/RS oferecendo serviços contábeis completos para empresas." />
+<meta name="twitter:image" content="images/hero.png" />
+
+<meta name="theme-color" content="#0542A4" />
+<link rel="canonical" href="https://escritoriodegrandi.com.br/" />
+<link rel="icon" href="favicon.ico" type="image/x-icon" />
+
+<meta name="robots" content="index, follow" />
+<meta name="language" content="Portuguese" />
+<meta name="geo.region" content="BR-RS" />
+<meta name="geo.placename" content="Gaurama" />
+
+<link rel="stylesheet" href="css/style.css" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Escritório Contábil De Grandi Ltda",
+  "description": "Escritório de contabilidade em Gaurama/RS oferecendo serviços contábeis completos para empresas e pessoas físicas.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua José Bonifácio, 26, Centro",
+    "addressLocality": "Gaurama",
+    "addressRegion": "RS",
+    "addressCountry": "BR"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+55-54-3391-1010",
+    "contactType": "customer service",
+    "areaServed": "BR",
+    "availableLanguage": "Portuguese"
+  }
+}
+</script>
+</head>
+<body>
+<div class="page-flex">
+
+<header class="site-header">
+  <div class="section-container">
+    <a href="index.html" class="site-logo"><img src="images/logo.png" alt="Escritório Contábil De Grandi" /></a>
+    <nav class="desktop-nav">
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="servicos.html">Serviços</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#localizacao">Localização</a>
+      <a href="#contato" class="nav-contact">Contato</a>
+    </nav>
+    <button class="mobile-menu-btn" aria-label="Abrir menu">
+      <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-overlay"></div>
+<div class="mobile-panel">
+  <div class="mobile-panel-header">
+    <div class="brand">De Grandi</div>
+    <button aria-label="Fechar menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+  </div>
+  <nav class="mobile-nav">
+    <ul>
+      <li><a href="#inicio">Início</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="servicos.html">Serviços</a></li>
+      <li><a href="#depoimentos">Depoimentos</a></li>
+      <li><a href="#localizacao">Localização</a></li>
+      <li><a href="#contato" class="nav-contact">Contato</a></li>
+    </ul>
+    <div class="mobile-contact">
+      <p>Entre em contato conosco</p>
+      <a href="tel:+555433911010">(54) 3391-1010</a>
+    </div>
+  </nav>
+</div>
+
+<main class="main-content">
+
+  <!-- HERO -->
+  <section id="inicio" class="hero">
+    <div class="section-container hero-grid">
+      <div class="hero-text reveal reveal-up">
+        <h1>Escritório Contábil <span>De Grandi</span></h1>
+        <p class="lead">Serviços contábeis completos e especializados. Cuidamos da contabilidade da sua empresa com excelência, segurança e tradição comprovada há mais de 40 anos no mercado.</p>
+        <div class="hero-ctas">
+          <a href="#contato" class="btn-primary">Fale Conosco
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+          <a href="servicos.html" class="btn-secondary">Nossos Serviços
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+        </div>
+        <div class="hero-features">
+          <div class="hero-feature">
+            <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="8" y2="10"/><line x1="12" y1="10" x2="12" y2="10"/><line x1="16" y1="10" x2="16" y2="10"/><line x1="8" y1="14" x2="8" y2="14"/><line x1="12" y1="14" x2="12" y2="14"/><line x1="16" y1="14" x2="16" y2="14"/><line x1="8" y1="18" x2="8" y2="18"/><line x1="12" y1="18" x2="12" y2="18"/></svg></div>
+            <div><h3>Contabilidade</h3><p>Completa e precisa</p></div>
+          </div>
+          <div class="hero-feature">
+            <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+            <div><h3>Assessoria</h3><p>Personalizada</p></div>
+          </div>
+          <div class="hero-feature">
+            <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+            <div><h3>Atendimento</h3><p>Especializado</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-media reveal reveal-up" data-delay="300">
+        <div class="hero-image-wrap">
+          <div class="hero-blob top"></div>
+          <img src="images/hero.png" alt="Escritório Contábil De Grandi - Serviços profissionais de contabilidade" />
+          <div class="hero-blob bottom"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BUTTONS -->
+  <section class="section-white">
+    <div class="section-container">
+      <div class="cta-grid reveal reveal-up">
+        <a href="abertura-de-empresa.html" class="cta-card">
+          <div class="cta-card-head">
+            <div class="cta-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v18Z"/><path d="M6 12H4a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h2"/><path d="M18 9h2a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1h-2"/><line x1="10" y1="6" x2="10" y2="6"/><line x1="14" y1="6" x2="14" y2="6"/><line x1="10" y1="10" x2="10" y2="10"/><line x1="14" y1="10" x2="14" y2="10"/><line x1="10" y1="14" x2="10" y2="14"/><line x1="14" y1="14" x2="14" y2="14"/></svg></div>
+            <h2>Abrir Empresa</h2>
+          </div>
+          <p>Precisa abrir uma nova empresa? Nossa equipe te ajuda em todo o processo de abertura.</p>
+        </a>
+        <a href="trazer-sua-empresa.html" class="cta-card">
+          <div class="cta-card-head">
+            <div class="cta-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
+            <h2>Já Tenho uma Empresa</h2>
+          </div>
+          <p>Já possui empresa e precisa de serviços contábeis? Fale conosco para uma consultoria.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre">
+    <div class="section-container">
+      <div class="reveal reveal-up">
+        <h2 class="section-title">Sobre Nós</h2>
+        <p class="section-subtitle">Vasta experiência em serviços contábeis e imobiliários em toda região Sul e restante do Brasil</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-image-wrap reveal reveal-left">
+          <img src="https://i.pinimg.com/1200x/80/eb/5a/80eb5aa736bff707aad224866c98880e.jpg" alt="Equipe do Escritório Contábil De Grandi" />
+        </div>
+
+        <div class="about-content reveal reveal-up">
+          <div>
+            <h3>Sobre Nós</h3>
+            <p>O Escritório De Grandi possui vasta experiência em serviços contábeis e na área de compra e venda de imóveis, sendo pioneiro em diversos segmentos de prestação de serviço ao cliente. Conta atualmente com atendimento na cidade de Viadutos/RS e também na cidade de Gaurama/RS, proporcionando aos clientes maior comodidade e acesso aos serviços oferecidos.</p>
+          </div>
+          <div>
+            <h3>Atuação</h3>
+            <p>Atuamos principalmente na prestação de serviços para a população de toda região Sul, mas também atendemos o restante do Brasil. Nossa equipe é treinada e qualificada, contando com profissionais formados nas áreas Contábil, de Administração de Empresas, Corretor de Imóveis e Avaliador Federal de Imóveis. Possuímos excelente consultoria e dispomos de diversos meios de informação sobre rotinas Contábeis, Trabalhistas e Tributárias.</p>
+          </div>
+          <div>
+            <h3>Diferencial</h3>
+            <p>Qualidade nos serviços prestados e responsabilidade sempre foram nosso diferencial, além de uma vasta gama de serviços que prestamos aos nossos clientes, visando sempre a satisfação e resolutividade dos problemas que afetam as pessoas e as empresas no dia a dia.</p>
+          </div>
+
+          <div class="about-pillars">
+            <div class="pillar">
+              <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.5 17 22l-5-3-5 3 1.5-8.5"/></svg></div>
+              <div><h4>Nosso Negócio</h4><p>Prestar serviços confiáveis com qualidade, seriedade e segurança</p></div>
+            </div>
+            <div class="pillar">
+              <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg></div>
+              <div><h4>Nossa Missão</h4><p>Garantir os melhores serviços e soluções com conhecimento e tecnologia</p></div>
+            </div>
+            <div class="pillar">
+              <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+              <div><h4>Nossos Princípios</h4><p>Confiança, qualidade, inovação e relacionamentos duradouros</p></div>
+            </div>
+            <div class="pillar">
+              <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+              <div><h4>Nossa Visão</h4><p>Crescer junto com nossos clientes e com toda a comunidade</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANOS -->
+  <section id="planos">
+    <div class="section-container">
+      <div class="reveal reveal-up">
+        <h2 class="section-title">Conheça Nossos Planos</h2>
+        <p class="section-subtitle">Escolha o plano que melhor se adapta às necessidades da sua empresa</p>
+      </div>
+
+      <div class="plans-grid">
+        <div class="plan-card reveal reveal-up">
+          <h3>Atividade Rural</h3>
+          <p>Especializado em atividades rurais e agronegócio com expertise técnica específica</p>
+          <ul class="plan-features">
+            <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Contabilidade rural especializada e personalizada</span></li>
+            <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Gestão completa de impostos rurais</span></li>
+            <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Controle detalhado de safras e produção</span></li>
+            <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Declarações específicas do setor agropecuário</span></li>
+          </ul>
+          <button class="btn-primary btn-full" data-plan="Atividade Rural">Solicitar Orçamento</button>
+        </div>
+
+        <div class="plan-card reveal reveal-up" data-delay="150">
+          <h3>Micro e Pequenas Empresas</h3>
+          <p>Soluções completas e eficazes para pequenos negócios em crescimento</p>
+          <ul class="plan-features">
+            <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Contabilidade completa e detalhada</span></li>
+            <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Apuração precisa de impostos</span></li>
+            <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Folha de pagamento organizada</span></li>
+            <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Suporte especializado personalizado</span></li>
+            <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Relatórios mensais detalhados</span></li>
+          </ul>
+          <button class="btn-primary btn-full" data-plan="Micro e Pequenas Empresas">Solicitar Orçamento</button>
+        </div>
+
+        <div class="plan-card reveal reveal-up" data-delay="300">
+          <h3>Profissional Liberal</h3>
+          <p>Para profissionais autônomos e liberais que buscam organização fiscal</p>
+          <ul class="plan-features">
+            <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Controle financeiro personalizado e eficiente</span></li>
+            <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Apuração otimizada de tributos</span></li>
+            <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Declaração de renda completa</span></li>
+            <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Consultoria tributária especializada</span></li>
+            <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span>Atendimento personalizado e diferenciado</span></li>
+          </ul>
+          <button class="btn-primary btn-full" data-plan="Profissional Liberal">Solicitar Orçamento</button>
+        </div>
+      </div>
+
+      <div class="plans-banner reveal reveal-up" data-delay="0">
+        <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>Contadores Experientes</h3>
+        <p>Acompanhamos sua contabilidade de perto com dedicação e expertise, garantindo que impostos, declarações e todas as obrigações contábeis estejam sempre corretas e em conformidade com a legislação vigente.</p>
+        <div class="stats">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg> Segurança Garantida</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg> Resultados Comprovados</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOTÃO SERVIÇOS -->
+  <section>
+    <div class="section-container">
+      <div class="services-cta reveal reveal-up">
+        <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
+        <h2 class="section-title">Nossos Serviços</h2>
+        <p class="section-subtitle">Descubra todas as soluções contábeis que oferecemos para o seu negócio</p>
+        <a href="servicos.html" class="btn-primary">Conheça Nossos Serviços
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section id="depoimentos">
+    <div class="section-container">
+      <div class="reveal reveal-up">
+        <h2 class="section-title">Depoimentos</h2>
+        <p class="section-subtitle">Veja o que nossos clientes dizem sobre nossos serviços</p>
+      </div>
+
+      <div class="testimonial-carousel">
+        <button class="carousel-nav prev" aria-label="Depoimento anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg></button>
+        <div class="testimonial-track-wrap">
+          <div class="testimonial-track">
+
+            <div class="testimonial-slide"><div class="testimonial-card"><div class="testimonial-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></div><svg class="quote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 0-1 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4z"/></svg><p class="content">"Excelente atendimento e profissionalismo incomparável. O Escritório De Grandi cuida de toda nossa contabilidade com muito cuidado e atenção aos detalhes, proporcionando tranquilidade e segurança em todas as operações."</p><div class="who"><h4>Maria Silva</h4><p>Empresa de Varejo</p></div></div></div>
+
+            <div class="testimonial-slide"><div class="testimonial-card"><div class="testimonial-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></div><svg class="quote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 0-1 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4z"/></svg><p class="content">"Trabalho com eles há mais de 10 anos e posso afirmar com certeza: sempre pontuais, precisos e muito atenciosos. Recomendo para qualquer empresa que busque excelência em serviços contábeis."</p><div class="who"><h4>João Santos</h4><p>Indústria Local</p></div></div></div>
+
+            <div class="testimonial-slide"><div class="testimonial-card"><div class="testimonial-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></div><svg class="quote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 0-1 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4z"/></svg><p class="content">"Equipe muito competente e dedicada ao sucesso dos clientes. Nos orientam em todas as questões fiscais e contábeis com clareza e objetividade. Uma parceria de confiança que se consolidou ao longo dos anos."</p><div class="who"><h4>Ana Costa</h4><p>Prestadora de Serviços</p></div></div></div>
+
+            <div class="testimonial-slide"><div class="testimonial-card"><div class="testimonial-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></div><svg class="quote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 0-1 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4z"/></svg><p class="content">"O escritório De Grandi transformou completamente nossa gestão financeira. Agora temos relatórios claros, precisos e entendemos melhor nossa situação fiscal, possibilitando decisões mais assertivas."</p><div class="who"><h4>Carlos De Grandi Filho</h4><p>Comércio de Autopeças</p></div></div></div>
+
+            <div class="testimonial-slide"><div class="testimonial-card"><div class="testimonial-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></div><svg class="quote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 0-1 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4z"/></svg><p class="content">"Desde que começamos com o Escritório De Grandi, nossa empresa cresceu 40% de forma sustentável. Eles nos ajudam em todas as decisões estratégicas com expertise e dedicação incomparáveis."</p><div class="who"><h4>Lucia Fernandes</h4><p>Restaurante Bella Vista</p></div></div></div>
+
+            <div class="testimonial-slide"><div class="testimonial-card"><div class="testimonial-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></div><svg class="quote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 0-1 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4z"/></svg><p class="content">"Profissionais extremamente qualificados e atualizados. Sempre nos mantêm informados sobre mudanças na legislação e nos orientam da melhor forma possível, garantindo conformidade e otimização."</p><div class="who"><h4>Roberto Machado</h4><p>Oficina Mecânica Central</p></div></div></div>
+
+            <div class="testimonial-slide"><div class="testimonial-card"><div class="testimonial-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></div><svg class="quote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 0-1 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4z"/></svg><p class="content">"Excelente assessoria contábil que faz toda a diferença! Eles cuidam de toda parte burocrática com eficiência para que possamos focar integralmente no atendimento aos nossos pacientes."</p><div class="who"><h4>Fernanda Oliveira</h4><p>Clínica Médica Saúde+</p></div></div></div>
+
+            <div class="testimonial-slide"><div class="testimonial-card"><div class="testimonial-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></div><svg class="quote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 0-1 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4z"/></svg><p class="content">"Trabalho em família há 15 anos com este escritório e posso garantir: confiança total! Eles conhecem nosso negócio como ninguém e sempre oferecem as melhores soluções."</p><div class="who"><h4>Pedro Grandi</h4><p>Agropecuária Grandi</p></div></div></div>
+
+            <div class="testimonial-slide"><div class="testimonial-card"><div class="testimonial-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></div><svg class="quote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 0-1 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4z"/></svg><p class="content">"Atendimento personalizado e sempre disponíveis para esclarecer dúvidas com paciência e conhecimento. Recomendo de olhos fechados para qualquer empresário que busque qualidade."</p><div class="who"><h4>Mariana Sperb</h4><p>Farmácia Popular</p></div></div></div>
+
+            <div class="testimonial-slide"><div class="testimonial-card"><div class="testimonial-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></div><svg class="quote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 0-1 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4z"/></svg><p class="content">"Organizaram toda nossa contabilidade de forma impecável e nos ajudaram a economizar significativamente em impostos através de estratégias legais eficazes. Parceiros essenciais para o crescimento!"</p><div class="who"><h4>Eduardo Santos</h4><p>Construtora Horizonte</p></div></div></div>
+
+            <div class="testimonial-slide"><div class="testimonial-card"><div class="testimonial-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></div><svg class="quote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 0-1 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4z"/></svg><p class="content">"Desde a abertura da empresa, eles nos acompanham com dedicação e profissionalismo. Sempre prestativos e com soluções práticas e eficientes para nossos desafios do dia a dia."</p><div class="who"><h4>Cristina De Bona</h4><p>Padaria Pão Nosso</p></div></div></div>
+
+            <div class="testimonial-slide"><div class="testimonial-card"><div class="testimonial-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></div><svg class="quote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 0-1 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4z"/></svg><p class="content">"Profissionalismo e competência excepcionais em todos os aspectos. Eles simplificaram nossa vida empresarial e nos deram tranquilidade necessária para crescer com segurança e sustentabilidade."</p><div class="who"><h4>Alexandre Ribeiro</h4><p>Transportadora Regional</p></div></div></div>
+
+            <div class="testimonial-slide"><div class="testimonial-card"><div class="testimonial-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></div><svg class="quote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 0-1 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4z"/></svg><p class="content">"O suporte do Escritório De Grandi foi fundamental para expandir nosso negócio com sucesso. Sempre nos orientam com as melhores práticas e estratégias mais adequadas ao nosso segmento."</p><div class="who"><h4>Juliana Moreira</h4><p>Loja de Roupas Fashion</p></div></div></div>
+
+          </div>
+        </div>
+        <button class="carousel-nav next" aria-label="Próximo depoimento"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCALIZAÇÃO -->
+  <section id="localizacao">
+    <div class="section-container">
+      <div class="reveal reveal-up">
+        <h2 class="section-title">Nossa Localização</h2>
+        <p class="section-subtitle">Visite nossos escritórios no Rio Grande do Sul</p>
+      </div>
+
+      <div class="location-grid">
+        <div class="location-card reveal reveal-left">
+          <h3>VIADUTOS/RS</h3>
+          <div class="location-row">
+            <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><h4>Endereço</h4><p>Av. Independência - n° 377<br />Centro<br />Viadutos/RS - CEP: 99820-000</p></div>
+          </div>
+          <div class="location-row">
+            <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13 1 .36 1.98.68 2.93a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.15-1.15a2 2 0 0 1 2.11-.45c.95.32 1.93.55 2.93.68A2 2 0 0 1 22 16.92Z"/></svg></div>
+            <div><h4>Telefones</h4><p>(54) 3699-1514<br />(54) 99688-5591</p></div>
+          </div>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3048.0!2d-52.0211366!3d-27.5723646!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjfCsDM0JzIwLjUiUyA1MsKwMDEnMTYuMSJX!5e0!3m2!1spt-BR!2sbr!4v1640995200000!5m2!1spt-BR!2sbr" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa de Viadutos/RS"></iframe>
+        </div>
+
+        <div class="location-card reveal reveal-right">
+          <h3>GAURAMA/RS</h3>
+          <div class="location-row">
+            <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><h4>Endereço</h4><p>Rua José Bonifácio - nº 26<br />Centro<br />Gaurama/RS - CEP: 99830-000</p></div>
+          </div>
+          <div class="location-row">
+            <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13 1 .36 1.98.68 2.93a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.15-1.15a2 2 0 0 1 2.11-.45c.95.32 1.93.55 2.93.68A2 2 0 0 1 22 16.92Z"/></svg></div>
+            <div><h4>Telefones</h4><p>(54) 3391-1010<br />(54) 98424-7020</p></div>
+          </div>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3048.0!2d-52.093249382199645!3d-27.587815027528517!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjfCsDM1JzE2LjEiUyA1MsKwMDUnMzUuNyJX!5e0!3m2!1spt-BR!2sbr!4v1640995200000!5m2!1spt-BR!2sbr" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa de Gaurama/RS"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato">
+    <div class="section-container">
+      <div class="reveal reveal-up max-w text-center">
+        <h2 class="section-title">Entre em Contato Conosco</h2>
+        <div class="contact-box">
+          <p class="intro">Estamos prontos para atender sua empresa com excelência e profissionalismo.</p>
+          <form id="contact-section-form" class="contact-form">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="name">Nome</label>
+                <input type="text" id="name" name="name" required placeholder="Seu nome completo" />
+              </div>
+              <div class="form-field">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" required placeholder="seu@email.com" />
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="company">Empresa</label>
+              <input type="text" id="company" name="company" placeholder="Nome da sua empresa" />
+            </div>
+            <div class="form-field">
+              <label for="phone">Telefone</label>
+              <input type="tel" id="phone" name="phone" required placeholder="(xx) xxxxx-xxxx" />
+            </div>
+            <div class="form-field">
+              <label for="message">Mensagem</label>
+              <textarea id="message" name="message" rows="4" placeholder="Como podemos ajudar?"></textarea>
+            </div>
+            <div class="submit-row">
+              <button type="submit" class="btn-whatsapp">
+                <img src="images/whatsapp-icon.png" alt="WhatsApp" class="btn-icon" />
+                Enviar via WhatsApp
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="section-container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="images/logo.png" alt="Escritório Contábil De Grandi" />
+        <p>Escritório de contabilidade oferecendo serviços contábeis completos com excelência e tradição no mercado há mais de 40 anos.</p>
+      </div>
+      <div class="footer-col">
+        <h3>VIADUTOS/RS</h3>
+        <div class="footer-contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Av. Independência - nº 377 - Centro<br />Viadutos/RS - CEP: 99820-000</span></div>
+        <div class="footer-contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13 1 .36 1.98.68 2.93a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.15-1.15a2 2 0 0 1 2.11-.45c.95.32 1.93.55 2.93.68A2 2 0 0 1 22 16.92Z"/></svg><span>(54) 3699-1514</span></div>
+        <div class="footer-contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13 1 .36 1.98.68 2.93a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.15-1.15a2 2 0 0 1 2.11-.45c.95.32 1.93.55 2.93.68A2 2 0 0 1 22 16.92Z"/></svg><span>(54) 99688-5591</span></div>
+      </div>
+      <div class="footer-col">
+        <h3>GAURAMA/RS</h3>
+        <div class="footer-contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Rua José Bonifácio - nº 26 - Centro<br />Gaurama/RS - CEP: 99830-000</span></div>
+        <div class="footer-contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13 1 .36 1.98.68 2.93a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.15-1.15a2 2 0 0 1 2.11-.45c.95.32 1.93.55 2.93.68A2 2 0 0 1 22 16.92Z"/></svg><span>(54) 3391-1010</span></div>
+        <div class="footer-contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13 1 .36 1.98.68 2.93a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.15-1.15a2 2 0 0 1 2.11-.45c.95.32 1.93.55 2.93.68A2 2 0 0 1 22 16.92Z"/></svg><span>(54) 98424-7020</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Escritório Contábil De Grandi Ltda. Todos os direitos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<button class="whatsapp-float" aria-label="Contato via WhatsApp">
+  <img src="images/whatsapp-icon.png" alt="WhatsApp" />
+</button>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
 </html>
